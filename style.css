@@ -499,7 +499,23 @@ hr
 .temp-container:hover{
     background-color: hsl(243, 23%, 30%);
 }
-
+.footer
+{
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.ending
+{   
+    text-align: center;
+    font-family: DM Sans;
+    font-weight: 300;
+    font-size: 20px;
+    padding-inline: 50px;
+    color: hsl(250, 6%, 84%);
+}
+.ending span{
+    color: red;
+}
 /* .temp1,.temp2
 {
    
