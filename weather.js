@@ -138,13 +138,26 @@ function loadingimage()
 }
 let geoLocation;
 let Suggestion;
-const Sec2 = document.querySelector(`.sec2`)
+const Sec2 = document.querySelector(`.sec2`) 
 const InputBox = document.querySelector(`#input`)
 const InputField = document.querySelector(`.input-field`)
 const CurrentNumDivArray = document.querySelectorAll(`.tempnum`)
 const B2cardTemp = document.querySelectorAll(`.b2card-temp`)
 const B2cardTime = document.querySelectorAll(`.b2card-time`)
 const DailyMaxTemp = document.querySelectorAll(`.max`)
+const unitscontainer = document.querySelector(`.unit-container`)
+
+unitscontainer.addEventListener(`click`,(e)=>
+{
+    document.querySelector(`.units-hamburgercontainer`).classList.toggle(`units-containerclicked`)
+    if(e.currentTarget.style.border)
+    {
+       e.currentTarget.style.border = ``
+    }
+    else e.currentTarget.style.border = `2px solid white`
+    e.stopPropagation()
+})
+
 // const DailyMinTemp = document.querySelectorAll(`.min`)
 Sec2.addEventListener('click',(event)=>
 {
@@ -221,4 +234,6 @@ window.addEventListener('click',(event)=>
   {
     Suggestion.style.display = `none`
   }
+  document.querySelector(`.units-hamburgercontainer`).classList.remove(`units-containerclicked`)
+  document.querySelector(`.unit-container`).style.border = ``
 })
