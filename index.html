@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=DM+Sans"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Bricolage+Grotesque"
+    />
+    <script src="weather.js" defer></script>
+    <title> Weather app</title>
+  </head>
+  <body>
+    <div class="header">
+      <div class="logo-container">
+        <div class="logo-image">
+          <img src="assets/images/logo.svg" alt="logo-image" />
+        </div>
+      </div>
+      <div class="unit-container">
+        <div class="unit-logo">
+          <img src="assets/images/icon-units.svg" alt="unit-icon" />
+        </div>
+        <div class="unit-other">
+          <div class="unit-text">Units</div>
+          <div class="unit-dropdown">
+            <img src="assets/images/icon-dropdown.svg" alt="dropdown-icon" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="main">
+      <div class="sec1">
+        <h1 class="heading">How's the sky looking today?</h1>
+      </div>
+      <div class="sec2">
+        <div class="input-field">
+          <div class="search-image">
+            <img
+              src="assets/images/icon-search.svg"
+              alt="search-icon"
+              width="80%"
+            />
+          </div>
+          <input type="text" placeholder="Search For a Place...." id="input" />
+        </div>
+        <div class="search-btn">Search</div>
+      </div>
+      <div class="sec3">
+        <div class="parta">
+          <div class="a1">
+            <div class="details">
+              <div class="country-details"></div>
+              <div class="date"></div>
+            </div>
+            <div class="other-content">
+              <div class="weather-icon">
+                <img
+                  src=""
+                  alt="weather-icon"
+                  width="100%"
+                />
+              </div>
+              <div class="temperature"></span></div>
+                <div class="loadingcontent">
+                  <div class="loadingimage">
+              <img src="assets/images/icon-loading.svg" alt="loading" width="100%">
+              </div>
+              <div class="loadingtext">
+                Loading
+              </div>
+            </div>
+            <div class="begin-content">- - -</div>
+            </div>
+          </div>
+          <div class="a2">
+            <div class="temp-card">
+              <div class="card-text">Feels like</div>
+              <div class="tempnum">---</span></div>
+            </div>
+            <div class="temp-card">
+              <div class="card-text">Humidity</div>
+              <div class="tempnum">---</span></div>
+            </div>
+            <div class="temp-card">
+              <div class="card-text">Wind</div>
+              <div class="tempnum">---</span></div>
+            </div>
+            <div class="temp-card">
+              <div class="card-text">Precipitation</div>
+              <div class="tempnum">---</span></div>
+            </div>
+          </div>
+          <div class="a3">Daily Forecast</div>
+          <div class="a4">
+            <div class="icon-card">
+              <div class="day">---</div>
+              <div class="icon-image">
+                <img
+                  src="assets/images/icon-drizzle.webp"
+                  alt="weather"
+                  width="100%"
+                />
+              </div>
+              <div class="icon-temp">
+                <div class="max">---</div>
+                <div class="min">---</div>
+              </div>
+            </div>
+            <div class="icon-card">
+              <div class="day">---</div>
+              <div class="icon-image">
+                <img
+                  src="assets/images/icon-drizzle.webp"
+                  alt="weather"
+                  width="100%"
+                />
+              </div>
+              <div class="icon-temp">
+                <div class="max">---</div>
+                <div class="min">---</div>
+              </div>
+            </div>
+            <div class="icon-card">
+              <div class="day">---</div>
+              <div class="icon-image">
+                <img
+                  src="assets/images/icon-drizzle.webp"
+                  alt="weather"
+                  width="100%"
+                />
+              </div>
+              <div class="icon-temp">
+                <div class="max">---</div>
+                <div class="min">---</div>
+              </div>
+            </div>
+            <div class="icon-card">
+              <div class="day">---</div>
+              <div class="icon-image">
+                <img
+                  src="assets/images/icon-drizzle.webp"
+                  alt="weather"
+                  width="100%"
+                />
+              </div>
+              <div class="icon-temp">
+                <div class="max">---</div>
+                <div class="min">---</div>
+              </div>
+            </div>
+            <div class="icon-card">
+              <div class="day">---</div>
+              <div class="icon-image">
+                <img
+                  src="assets/images/icon-drizzle.webp"
+                  alt="weather"
+                  width="100%"
+                />
+              </div>
+              <div class="icon-temp">
+                <div class="max">---</div>
+                <div class="min">---</div>
+              </div>
+            </div>
+            <div class="icon-card">
+              <div class="day">---</div>
+              <div class="icon-image">
+                <img
+                  src="assets/images/icon-drizzle.webp"
+                  alt="weather"
+                  width="100%"
+                />
+              </div>
+              <div class="icon-temp">
+                <div class="max">---</div>
+                <div class="min">---</div>
+              </div>
+            </div>
+            <div class="icon-card">
+              <div class="day">---</div>
+              <div class="icon-image">
+                <img
+                  src="assets/images/icon-drizzle.webp"
+                  alt="weather"
+                  width="100%"
+                />
+              </div>
+              <div class="icon-temp">
+                <div class="max">---</div>
+                <div class="min">---</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="partb">
+          <div class="b1">
+            <div class="b1-text">Hourly Forecast</div>
+            <div class="b1-other">
+              <div class="b1-day">--</div>
+              <div class="b1-dropdown">
+                <img
+                  src="assets/images/icon-dropdown.svg"
+                  alt="dropdown-icon"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="b2">
+            <div class="b2-card">
+              <div class="b2card-container">
+                <div class="b2card-image">
+                  <img
+                    src="assets/images/icon-drizzle.webp"
+                    alt="weather-icon"
+                    width="100%"
+                  />
+                </div>
+                <div class="b2card-time">---</div>
+              </div>
+              <div class="b2card-temp">---</div>
+            </div>
+            <div class="b2-card">
+              <div class="b2card-container">
+                <div class="b2card-image">
+                  <img
+                    src="assets/images/icon-drizzle.webp"
+                    alt="weather-icon"
+                    width="100%"
+                  />
+                </div>
+                <div class="b2card-time">---</div>
+              </div>
+              <div class="b2card-temp">---</div>
+            </div>
+            <div class="b2-card">
+              <div class="b2card-container">
+                <div class="b2card-image">
+                  <img
+                    src="assets/images/icon-drizzle.webp"
+                    alt="weather-icon"
+                    width="100%"
+                  />
+                </div>
+                <div class="b2card-time">---</div>
+              </div>
+              <div class="b2card-temp">---</div>
+            </div>
+            <div class="b2-card">
+              <div class="b2card-container">
+                <div class="b2card-image">
+                  <img
+                    src="assets/images/icon-drizzle.webp"
+                    alt="weather-icon"
+                    width="100%"
+                  />
+                </div>
+                <div class="b2card-time">---</div>
+              </div>
+              <div class="b2card-temp">---</div>
+            </div>
+            <div class="b2-card">
+              <div class="b2card-container">
+                <div class="b2card-image">
+                  <img
+                    src="assets/images/icon-drizzle.webp"
+                    alt="weather-icon"
+                    width="100%"
+                  />
+                </div>
+                <div class="b2card-time">---</div>
+              </div>
+              <div class="b2card-temp">---</div>
+            </div>
+            <div class="b2-card">
+              <div class="b2card-container">
+                <div class="b2card-image">
+                  <img
+                    src="assets/images/icon-drizzle.webp"
+                    alt="weather-icon"
+                    width="100%"
+                  />
+                </div>
+                <div class="b2card-time">---</div>
+              </div>
+              <div class="b2card-temp">---</div>
+            </div>
+            <div class="b2-card">
+              <div class="b2card-container">
+                <div class="b2card-image">
+                  <img
+                    src="assets/images/icon-drizzle.webp"
+                    alt="weather-icon"
+                    width="100%"
+                  />
+                </div>
+                <div class="b2card-time">---</div>
+              </div>
+              <div class="b2card-temp">---</div>
+            </div>
+          </div>
+          <div class="day-hamburgercontainer">
+            <div class="day-text">Monday</div>
+            <div class="day-text">Tuesday</div>
+            <div class="day-text">Wednesday</div>
+            <div class="day-text">Thursday</div>
+            <div class="day-text">Friday</div>
+            <div class="day-text">Saturday</div>
+            <div class="day-text">Sunday</div>
+          </div>
+        </div>
+      </div>
+      <div class="units-hamburgercontainer">
+        <div class="ham1">Switch to Imperial</div>
+        <div class="ham2">
+          <div class="head1">Temperature</div>
+          <div class="temp-container">
+          <div class="temp1">Celcius</div>
+          <div class="ham-icon">
+            <img src="assets/images/icon-checkmark.svg" alt="checkmark">
+          </div>
+        </div>
+        <div class="temp-container">
+          <div class="temp2">Fahrenheit</div>
+          <div class="ham-icon">
+            <img src="assets/images/icon-checkmark.svg" alt="checkmark">
+          </div>
+          </div>
+          <hr>
+        </div>
+        <div class="ham2">
+          <div class="head1">Temperature</div>
+          <div class="temp-container">
+          <div class="temp1">Celcius</div>
+          <div class="ham-icon">
+            <img src="assets/images/icon-checkmark.svg" alt="checkmark">
+          </div>
+          </div>
+          <div class="temp-container">
+          <div class="temp2">Fahrenheit</div>
+          <div class="ham-icon">
+            <img src="assets/images/icon-checkmark.svg" alt="checkmark">
+          </div>
+          </div>
+          <hr>
+        </div>
+        <div class="ham2">
+          <div class="head1">Temperature</div>
+          <div class="temp-container">
+          <div class="temp1">Celcius</div>
+          <div class="ham-icon">
+            <img src="assets/images/icon-checkmark.svg" alt="checkmark">
+          </div>
+          </div>
+          <div class="temp-container">
+          <div class="temp2">Fahrenheit</div>
+          <div class="ham-icon">
+            <img src="assets/images/icon-checkmark.svg" alt="checkmark">
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
